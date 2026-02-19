@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - Catholic Counselling Uganda</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/contact.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+</head>
+<body>
+   <!-- Navigation -->
+   <nav class="navbar navbar-expand-lg fixed-top">
+    <div class="container">
+        <a class="navbar-brand" href="index.html">
+            <div class="logo-container">
+                <img src="images/Logo.jpg" alt="Catholic Counselling Uganda Logo">
+            </div>
+            <span class="brand-text">Catholic Counselling Uganda</span>
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+            aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ">
+                <li class="nav-item">
+                    <a class="nav-link" href="index.html">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="about.html">About</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="services.html">Counselling Services</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="counselors.html">Meet Our Counselors</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="booking.html">Booking</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="contact.html">Contact</a>
+                </li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+
+    <!-- Page Header -->
+    <header class="page-header">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-12 text-center">
+                    <h1>Contact Us</h1>
+                    <p class="lead">We're here to help and answer any questions you might have</p>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Contact Section -->
+    <section class="contact-section py-5">
+        <div class="container">
+            <div class="row">
+                <!-- Contact Form -->
+                <div class="col-lg-6 mb-4">
+                    <div class="card shadow">
+                        <div class="card-body">
+                            <h3 class="mb-4">Send us a Message</h3>
+                            <form id="contactForm" action="https://formspree.io/f/your-form-id" method="POST">
+                                <div class="mb-3">
+                                    <label for="name" class="form-label">Name</label>
+                                    <input type="text" class="form-control" id="name" name="name" required>
+                                </div>
+                                <div class="mb-3">
+                                    <label for="email" class="form-label">Email</label>
+                                    <input type="email" class="form-control" id="email" name="email" required>
+                                </div>
+                                <div class="mb-3">
+                                    <label for="phone" class="form-label">Phone (optional)</label>
+                                    <input type="tel" class="form-control" id="phone" name="phone">
+                                </div>
+                                <div class="mb-3">
+                                    <label for="inquiryType" class="form-label">Inquiry Type</label>
+                                    <select class="form-select" id="inquiryType" name="inquiryType" required>
+                                        <option value="">Select an option</option>
+                                        <option value="General">General Inquiry</option>
+                                        <option value="Booking">Booking Question</option>
+                                        <option value="Billing">Billing Query</option>
+                                    </select>
+                                </div>
+                                <div class="mb-3">
+                                    <label for="message" class="form-label">Message</label>
+                                    <textarea class="form-control" id="message" name="message" rows="4" required></textarea>
+                                </div>
+                                <button type="submit" class="btn btn-primary">Send Message</button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Contact Information -->
+                <div class="col-lg-6">
+                    <div class="contact-info">
+                        <h3>Get in Touch</h3>
+                        <p class="mb-4 text-success">We're here to help you on your journey to healing and growth.</p>
+                        
+                        <h4>Office Hours</h4>
+                        <p class="text-success">Monday - Friday: 9:00 AM - 5:00 PM<br>
+                        Saturday: 9:00 AM - 1:00 PM<br>
+                        Sunday: Closed</p>
+                        <p class="text-success">Virtual appointments also available!</p>
+
+                        <h4>Contact Details</h4>
+                        <p>
+                            <i class="fas fa-map-marker-alt me-2" style="color:#002244;"></i> 123 Kampala Road, Kampala<br>
+                            <i class="fas fa-phone me-2"></i> <a href="tel:+256123456789">+256 123 456 789</a><br>
+                            <i class="fas fa-envelope me-2"></i> <a href="mailto:info@catholiccounsellingug.org">info@catholiccounsellingug.org</a>
+                        </p>
+
+                        <!-- Google Map -->
+                        <div class="map-container mt-4">
+                            <iframe 
+                                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3989.7573641255247!2d32.5726!3d0.3176!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMMKwMTknMDMuNCJOIDMywrAzNCcyMS40IkU!5e0!3m2!1sen!2sug!4v1234567890"
+                                width="100%" 
+                                height="300" 
+                                style="border:0;" 
+                                allowfullscreen="" 
+                                loading="lazy">
+                            </iframe>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-5 text-white">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 mb-4 mb-lg-0">
+                    <h5>Catholic Counselling Uganda</h5>
+                    <p>Guided by Faith, Rooted in Compassion</p>
+                    <p>
+                        <i class="fas fa-map-marker-alt me-2"></i> 123 Kampala Road, Kampala<br>
+                        <i class="fas fa-phone me-2"></i> <a href="tel:+256123456789" class="text-white">+256 123 456 789</a><br>
+                        <i class="fas fa-envelope me-2"></i> <a href="mailto:info@catholiccounsellingug.org" class="text-white">info@catholiccounsellingug.org</a>
+                    </p>
+                </div>
+                <div class="col-lg-4 mb-4 mb-lg-0">
+                    <h5>Quick Links</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="index.html" class="text-white">Home</a></li>
+                        <li><a href="about.html" class="text-white">About Us</a></li>
+                        <li><a href="services.html" class="text-white">Counseling Services</a></li>
+                        <li><a href="counselors.html" class="text-white">Meet Our Counselors</a></li>
+                        <li><a href="booking.html" class="text-white">Book an Appointment</a></li>
+                        <li><a href="contact.html" class="text-white">Contact Us</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-4">
+                    <h5>Connect With Us</h5>
+                    <div class="social-icons">
+                        <a href="#" class="text-white me-3"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="text-white me-3"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="text-white me-3"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="text-white"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+            </div>
+            <hr class="my-4">
+            <div class="text-center">
+                <p class="mb-0">&copy; 2025 Catholic Counselling Uganda. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JavaScript -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+   <script src="js/contact.js"></script>
+</body>
+</html>
